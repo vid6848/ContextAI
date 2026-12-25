@@ -21,6 +21,8 @@ psycopg-pool==3.3.3
 
 # Memory, RAG & documents
 chromadb==1.5.9
+# Used by ChromaDB's embedding model, which breaks with tokenizers 1.x
+tokenizers==0.23.3
 pymupdf==1.28.2
 
 # Reminders: natural-language times
